@@ -1,0 +1,219 @@
+{
+  "feature_names": [
+    "baseline value",
+    "accelerations",
+    "fetal_movement",
+    "uterine_contractions",
+    "light_decelerations",
+    "severe_decelerations",
+    "prolongued_decelerations",
+    "abnormal_short_term_variability",
+    "mean_value_of_short_term_variability",
+    "percentage_of_time_with_abnormal_long_term_variability",
+    "mean_value_of_long_term_variability",
+    "histogram_width",
+    "histogram_min",
+    "histogram_max",
+    "histogram_number_of_peaks",
+    "histogram_number_of_zeroes",
+    "histogram_mode",
+    "histogram_mean",
+    "histogram_median",
+    "histogram_variance",
+    "histogram_tendency"
+  ],
+  "class_names": [
+    "Normal",
+    "Suspect",
+    "Pathological"
+  ],
+  "accuracy": 0.9413,
+  "balanced_accuracy": 0.8975,
+  "f1_weighted": 0.9409,
+  "f1_macro": 0.8896,
+  "roc_auc": 0.9788,
+  "feature_importances": {
+    "baseline value": 0.06495869021450769,
+    "accelerations": 0.03509436822557417,
+    "fetal_movement": 0.04729780944440234,
+    "uterine_contractions": 0.041537178806943076,
+    "light_decelerations": 0.014022587735920564,
+    "severe_decelerations": 0.0,
+    "prolongued_decelerations": 0.02713560221329493,
+    "abnormal_short_term_variability": 0.11869931024027894,
+    "mean_value_of_short_term_variability": 0.034715379367846584,
+    "percentage_of_time_with_abnormal_long_term_variability": 0.10581368907754111,
+    "mean_value_of_long_term_variability": 0.0773137269764269,
+    "histogram_width": 0.0640491169559615,
+    "histogram_min": 0.06412491472750702,
+    "histogram_max": 0.046767225043583716,
+    "histogram_number_of_peaks": 0.03213825513529902,
+    "histogram_number_of_zeroes": 0.008565148184643372,
+    "histogram_mode": 0.05237626013795194,
+    "histogram_mean": 0.06624725233078148,
+    "histogram_median": 0.04494807852649132,
+    "histogram_variance": 0.04274994315167134,
+    "histogram_tendency": 0.011445463503373
+  },
+  "top_features": [
+    "abnormal_short_term_variability",
+    "percentage_of_time_with_abnormal_long_term_variability",
+    "mean_value_of_long_term_variability",
+    "histogram_mean",
+    "baseline value",
+    "histogram_min",
+    "histogram_width",
+    "histogram_mode",
+    "fetal_movement",
+    "histogram_max"
+  ],
+  "best_lgb_params": {
+    "n_estimators": 451,
+    "max_depth": 5,
+    "learning_rate": 0.03548826903298217,
+    "num_leaves": 185,
+    "subsample": 0.9233836221974785,
+    "subsample_freq": 6,
+    "colsample_bytree": 0.5253184322165941,
+    "reg_alpha": 0.021639889222004622,
+    "reg_lambda": 0.06394434311023803,
+    "min_child_samples": 55,
+    "min_split_gain": 0.0017633823472021637
+  },
+  "feature_ranges": {
+    "baseline value": {
+      "min": 106.0,
+      "max": 160.0,
+      "mean": 133.3039,
+      "std": 9.8408
+    },
+    "accelerations": {
+      "min": 0.0,
+      "max": 0.019,
+      "mean": 0.0032,
+      "std": 0.0039
+    },
+    "fetal_movement": {
+      "min": 0.0,
+      "max": 0.481,
+      "mean": 0.0095,
+      "std": 0.0467
+    },
+    "uterine_contractions": {
+      "min": 0.0,
+      "max": 0.015,
+      "mean": 0.0044,
+      "std": 0.0029
+    },
+    "light_decelerations": {
+      "min": 0.0,
+      "max": 0.015,
+      "mean": 0.0019,
+      "std": 0.003
+    },
+    "severe_decelerations": {
+      "min": 0.0,
+      "max": 0.001,
+      "mean": 0.0,
+      "std": 0.0001
+    },
+    "prolongued_decelerations": {
+      "min": 0.0,
+      "max": 0.005,
+      "mean": 0.0002,
+      "std": 0.0006
+    },
+    "abnormal_short_term_variability": {
+      "min": 12.0,
+      "max": 87.0,
+      "mean": 46.9901,
+      "std": 17.1928
+    },
+    "mean_value_of_short_term_variability": {
+      "min": 0.2,
+      "max": 7.0,
+      "mean": 1.3328,
+      "std": 0.8832
+    },
+    "percentage_of_time_with_abnormal_long_term_variability": {
+      "min": 0.0,
+      "max": 91.0,
+      "mean": 9.8467,
+      "std": 18.3969
+    },
+    "mean_value_of_long_term_variability": {
+      "min": 0.0,
+      "max": 50.7,
+      "mean": 8.1876,
+      "std": 5.6282
+    },
+    "histogram_width": {
+      "min": 3.0,
+      "max": 180.0,
+      "mean": 70.4459,
+      "std": 38.9557
+    },
+    "histogram_min": {
+      "min": 50.0,
+      "max": 159.0,
+      "mean": 93.5795,
+      "std": 29.5602
+    },
+    "histogram_max": {
+      "min": 122.0,
+      "max": 238.0,
+      "mean": 164.0254,
+      "std": 17.9442
+    },
+    "histogram_number_of_peaks": {
+      "min": 0.0,
+      "max": 18.0,
+      "mean": 4.0682,
+      "std": 2.9494
+    },
+    "histogram_number_of_zeroes": {
+      "min": 0.0,
+      "max": 10.0,
+      "mean": 0.3236,
+      "std": 0.7061
+    },
+    "histogram_mode": {
+      "min": 60.0,
+      "max": 187.0,
+      "mean": 137.452,
+      "std": 16.3813
+    },
+    "histogram_mean": {
+      "min": 73.0,
+      "max": 182.0,
+      "mean": 134.6105,
+      "std": 15.5936
+    },
+    "histogram_median": {
+      "min": 77.0,
+      "max": 186.0,
+      "mean": 138.0903,
+      "std": 14.4666
+    },
+    "histogram_variance": {
+      "min": 0.0,
+      "max": 269.0,
+      "mean": 18.8081,
+      "std": 28.9776
+    },
+    "histogram_tendency": {
+      "min": -1.0,
+      "max": 1.0,
+      "mean": 0.3203,
+      "std": 0.6108
+    }
+  },
+  "class_distribution": {
+    "Normal": 1655,
+    "Suspect": 295,
+    "Pathological": 176
+  },
+  "n_samples": 2126,
+  "n_features": 21,
+  "optuna_trials": 50
+}
